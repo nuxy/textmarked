@@ -9,8 +9,9 @@ Enable Markdown editing in HTML `<textarea />`
 ## Features
 
 - Extensible HTML/CSS interface.
-- Drop-in replacement for existing input element.
-- Scales to match `TEXTAREA` element dimensions.
+- Drop-in replacement for existing `<textarea>` element.
+- Scales to match current element dimensions.
+- Support for [Markdown Basic Syntax](#supported-elements)
 - Easy to set-up and customize. **No dependencies**.
 
 Checkout the [demo](https://nuxy.github.io/textmarked) for examples of use.
