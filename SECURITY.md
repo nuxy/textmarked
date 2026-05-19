@@ -7,6 +7,12 @@
 | x.1.0   | :white_check_mark: |
 | x.2.0   | :white_check_mark: |
 
+Frequency of updates
+
+Dependabot may report security issues related to this project but 100% of the time it's related to a third-party dependency that is only used when generating the demo (the library iself has no dependencies).
+
+That being said, the urgency of resolving these flagged issues is minimal, at best, considering new issues seems to be reported on a weekly basis.
+
 ## Reporting an issue
 
 If you find a vulnerability with this package, please report it [here](https://github.com/nuxy/textmarked/issues) for full disclosure.
