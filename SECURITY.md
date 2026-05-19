@@ -4,10 +4,10 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| x.1.0   | :white_check_mark: |
+| x.1.0   | :x:                |
 | x.2.0   | :white_check_mark: |
 
-Frequency of updates
+## Frequency of updates
 
 Dependabot may report security issues related to this project but 100% of the time it's related to a third-party dependency that is only used when generating the demo (the library iself has no dependencies).
 
