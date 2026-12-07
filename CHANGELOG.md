@@ -28,3 +28,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Upgraded Babel to latest release
 - Upgraded Webdriver.IO to latest (9.27.1)
 - Replaced ESLint deprecated release
+
+## [0.2.3] - 2026-12-06
+
+- Upgraded outdated NPM packages
+- NPM security updates
