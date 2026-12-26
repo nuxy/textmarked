@@ -2,10 +2,9 @@ name: Tests
 on: [push]
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     environment: ci
     strategy:
-      fail-fast: false
       matrix:
         firefox-version: ['latest']
         node-version: ['22.x', '24.x']
