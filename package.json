@@ -9,7 +9,7 @@
     "sass": "sass src/textmarked.scss dist/textmarked.css",
     "minify-css": "node-minify --compressor clean-css --input 'dist/textmarked.css' --output 'dist/textmarked.min.css'",
     "minify-js": "node-minify --compressor uglify-js --input 'dist/textmarked.js' --output 'dist/textmarked.min.js'",
-    "prepack": "npm run build",
+    "prepack": "npm run lint && npm run build",
     "test": "wdio wdio.conf.js"
   },
   "repository": {
