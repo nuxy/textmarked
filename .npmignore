@@ -5,6 +5,6 @@ eslint.config.js
 demo
 ISSUE_TEMPLATE.md
 package.*
-node_modules
+SECURITY.md
 test
 wdio.conf.js
