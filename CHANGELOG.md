@@ -33,3 +33,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 
 - Upgraded outdated NPM packages
 - NPM security updates
+
+## [0.3.0] 2026-12-26
+
+- Upgraded ESLint to v10 major release
+- Upgraded Babel to v8 major release
+- Upgraded SASS to v2 major release
+- Removed @babel/core (bundled with CLI)
+- Removed unused preset/configuration
