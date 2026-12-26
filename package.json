@@ -42,6 +42,6 @@
     "@wdio/mocha-framework": "^10.2.0",
     "@wdio/spec-reporter": "^10.2.0",
     "eslint": "^10.17.0",
-    "sass": "^1.108.2"
+    "sass": "^2.3.0"
   }
 }
